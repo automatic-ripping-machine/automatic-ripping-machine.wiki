@@ -1,0 +1,3 @@
+Welcome to the automatic-ripping-machine wiki!
+
+Documentation for this project is still in it's infancy....
