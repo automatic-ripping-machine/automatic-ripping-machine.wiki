@@ -1,3 +1,3 @@
 ### Installation Helps
-* [Example1](wiki/example1)
+* [VMware](wiki/vmware)
 * [Example2](wiki/example2)
