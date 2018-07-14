@@ -1,1 +1,2 @@
-This is the 1st example.
+See Ben's original blog post...
+[https://b3n.org/automatic-ripping-machine/](https://b3n.org/automatic-ripping-machine/)
