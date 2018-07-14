@@ -1,4 +1,3 @@
 ### Installation Helps
-[Home][[_Sidebar]]
-* [[VMware]]
-* [[Example2]]
+[[VMware]]
+[[Example2]]
