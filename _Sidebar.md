@@ -1,4 +1,4 @@
-<h6><strong>Installation Helps</strong>
+<h4><strong>Installation Helps</strong>
 <ul>
 <li>[[ARM-workflow-diagram]]</li>
 <li>[[Related-Projects-and-HowTos]]</a></li>
@@ -6,4 +6,4 @@
 <strong>Hardware/OS HowTo's</strong>
 <ul>
 <li>[[VMware]]</a></li>
-</ul></h6>
+</ul></h4>
