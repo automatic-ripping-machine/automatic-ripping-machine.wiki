@@ -125,10 +125,12 @@ sudo systemctl enable armui
 sudo systemctl start armui
 ```
 
-
 Setup is now almost complete! Reboot...
 
-### Setting up the database
+## Setting up the database
+Before you visit the setup page you may need to fix permissions in the arm home directory
+`sudo chmod -R 775 /home/arm`
+
 You will need to visit your http://WEBSERVER_IP:WEBSERVER_PORT/setup  
 							&#x26A0; &#x26A0; **!!!WARNING!!!** &#x26A0; &#x26A0;  					
 
