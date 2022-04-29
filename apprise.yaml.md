@@ -48,4 +48,4 @@ If you would like a services added to ARM that is not yet listed here, please op
   - Zilup
 
 
-You can view the full file here  [apprise.yaml](https://github.com/1337-server/automatic-ripping-machine/blob/2.2_dev/docs/apprise.yaml)
+You can view the full file here  [apprise.yaml](https://github.com/automatic-ripping-machine/automatic-ripping-machine/blob/v2_devel/docs/apprise.yaml)

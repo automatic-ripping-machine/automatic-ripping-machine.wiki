@@ -1,6 +1,6 @@
 ## Overview
 
-Insert an optical disc (Blu-Ray, DVD, CD) and checks to see if it's audio, video (Movie or TV), or data, then rips it.
+Insert an optical disc (Blu-ray, DVD, CD) and checks to see if it's audio, video (Movie or TV), or data, then rips it.
 
 See: https://b3n.org/automatic-ripping-machine for a more detailed breakdown of how the project started.
 
@@ -9,7 +9,7 @@ See: https://b3n.org/automatic-ripping-machine for a more detailed breakdown of 
 
 - Detects insertion of disc using udev
 - Determines disc type...
-  - If video (Blu-Ray or DVD)
+  - If video (Blu-ray or DVD)
     - Retrieve title from disc or OMdb API to name the folder "movie title (year)" so that Plex or Emby can pick it up
     - Determine if video is Movie or TV using OMDb API
     - Rip using MakeMKV or HandBrake (can rip all features or main feature)

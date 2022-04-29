@@ -18,8 +18,8 @@ If it doesnt you udev isnt setup on the host machine.
 
 
 ## Docker is adding jobs but no files are created
-Check the docker to make sure both the UID and GID match to a user outside of the container, and the user has write permissions to the media directory.
-You may need to chmod your media/music directories outside of the container. 
+Check the docker to make sure both the UID and GID match to a user outside the container, and the user has write permissions to the media directory.
+You may need to chmod your media/music directories outside the container. 
 
 ## Changing where the docker puts files
 **DO NOT try to change these paths in the arm.yaml** 

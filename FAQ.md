@@ -13,7 +13,7 @@ When a disc is inserted, udev rules should launch a script (scripts/arm_wrapper.
   sudo udevadm control --reload-rules 
   ```
 - Make sure the user arm has write permission to the location you have set in your arm.yaml
-    You can test these permission by inserting a disc and running (remember to replace sr0 with the name of your own device)
+    You can test these permissions by inserting a disc and running (remember to replace sr0 with the name of your own device)
 	
     `sudo -u arm /usr/bin/python3 /opt/arm/arm/ripper/main.py -d sr0`
 
@@ -39,7 +39,7 @@ Change false to true
 
 `Save the changes to arm.yaml (Ctr + S  then Ctr + x) or pressing submit on the ARM settings page
 
-## ARM wont eject the DVD disc until it finishes transcoding
+## ARM won't eject the DVD until it finishes transcoding
 
 To enable stacking of DVD's there are a couple of settings that must be changed
  - `RIPMETHOD: "mkv"` and `MAINFEATURE: false`
@@ -48,7 +48,7 @@ To enable stacking of DVD's there are a couple of settings that must be changed
 
 The reason these aren't enabled by default is that Rip method being set to mkv can cause issues with blurays
 
-## I cant get Intel QuickSync to work
+## I can't get Intel QuickSync to work
 
 - To check if **Intel QuickSync** is enabled and is set up correctly you can run
    ```
@@ -86,11 +86,11 @@ The reason these aren't enabled by default is that Rip method being set to mkv c
 
 - Make sure you only install drivers for your own graphics card. Installing incorrect drivers can cause issues with AMD VCE (personally mesa-vulkan-drivers caused a headache, your own may vary)
 
-- Did you compile HandBrakeCLI from source ? Currently VCE in not enabled by default by any distro. To enable VCE you **MUST** Compile HandBrake from source with the `--enable-vce` flag set. You can see an example of the code [HERE](https://github.com/1337-server/automatic-ripping-machine/blob/v2.2_dev_ubuntu/scripts/ubuntu-quicksync.sh)
+- Did you compile HandBrakeCLI from source ? Currently, VCE in not enabled by default by any distro. To enable VCE you **MUST** Compile HandBrake from source with the `--enable-vce` flag set. You can see an example of the code [HERE](https://github.com/1337-server/automatic-ripping-machine/blob/v2.2_dev_ubuntu/scripts/ubuntu-quicksync.sh)
 
 
 ## I cant get NVIDIA NVENC to work
- - I have no idea, and i can't test.
+ - I have no idea, and I can't test.
 
 ## Other problems
 - Check ARM log files 
