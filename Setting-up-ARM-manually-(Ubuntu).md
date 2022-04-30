@@ -34,7 +34,7 @@ sudo passwd arm
 ### Set up repos and install dependencies
 
 ```bash
-sudo apt-get install git -y
+sudo apt-get install git lsdvd -y
 sudo add-apt-repository ppa:heyarje/makemkv-beta
 sudo add-apt-repository ppa:stebbins/handbrake-releases
 
