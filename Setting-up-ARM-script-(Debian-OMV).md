@@ -6,7 +6,7 @@ This is **not recommended** for first time installs. This was only really intend
 ## For the attended install use:
  ```
  sudo apt install wget
- wget https://raw.githubusercontent.com/automatic-ripping-machine/automatic-ripping-machine/v2_devel/scripts/debian-setup.sh
+ wget https://raw.githubusercontent.com/automatic-ripping-machine/automatic-ripping-machine/v2_devel/scripts/install/debian-install.sh
  sudo chmod +x debian-setup.sh
  sudo ./debian-setup.sh
  sudo chmod +x /opt/arm/scripts/update_key.sh
