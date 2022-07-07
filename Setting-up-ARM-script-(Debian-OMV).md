@@ -1,43 +1,29 @@
 
 # Auto Install Script For OpenMediaVault/Debian
 
-This is **not recommended** for first time installs. This was only really intended to be used to reinstall on an environment you know works fully with ARM
+This is **not recommended** for first time installations. This was only really intended to be used to reinstall on an environment you know works fully with ARM
 
 ## For the attended install use:
  ```
  sudo apt install wget
- wget https://raw.githubusercontent.com/automatic-ripping-machine/automatic-ripping-machine/v2_devel/scripts/install/debian-install.sh
- sudo chmod +x debian-setup.sh
- sudo ./debian-setup.sh
+ wget https://raw.githubusercontent.com/automatic-ripping-machine/automatic-ripping-machine/v2_devel/scripts/installers/debian-install.sh
+ sudo chmod +x debian-install.sh
+ sudo ./debian-install.sh
  sudo chmod +x /opt/arm/scripts/update_key.sh
  ```
  ```reboot``` 
  to complete installation.
- 
- 
- ## For the silent install use
-
-  ```
- sudo  apt -qqy install wget
- wget https://raw.githubusercontent.com/automatic-ripping-machine/automatic-ripping-machine/v2_devel/scripts/deb-install-quiet.sh
- sudo chmod +x deb-install-quiet.sh
- sudo ./deb-install-quiet.sh
- sudo chmod +x /opt/arm/scripts/update_key.sh
- ```
-```reboot``` 
- to complete installation.
 
 
-
-## Post install (both versions)
+## Post install
 
 ### Setting up the database
 You will need to visit your http://WEBSERVER_IP:WEBSERVER_PORT/setup  
 							&#x26A0; &#x26A0; **!!!WARNING!!!** &#x26A0; &#x26A0;  					
 
 Visiting this page will delete your current database and create a new db file. You WILL lose jobs/tracks/etc from your database
-This will setup the new database, and ask you to make an admin account. Because of the changes to the armui its not possible to view/change/delete entries without logging in. 
-Due to these large number of changes to the database its not currently possible to upgrade without creating a new database, this may change later
+This will set up the new database, and ask you to make an admin account. Because of the changes to the armui it's not possible to view/change/delete entries without logging in. 
+Due to these large number of changes to the database it's not currently possible to upgrade without creating a new database, this may change later
 but for now you will lose all previous jobs/tracks/configs.
 
 Once it has deleted the current database, it will redirect you to sign in. The default username and password is
