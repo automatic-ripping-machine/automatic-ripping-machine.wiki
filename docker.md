@@ -43,17 +43,16 @@ The script will now:
     1. If the returned value of 1. is not 1000, enter that value for `ARM_UID`. If the returned value is 1000, delete that line from the script.
     2. If the returned value of 2. is not 1000, enter that value for `ARM_GID`. If the returned value is 1000, delete that line from the script.
     3. Fill in the appropriate paths for the volumes being mounted
-    4. Fill in the list of CPU core threads to give the container in `--cpuset-cpus`. It's highly recommended to leave at least one core for the hypervisor to use so the host machine doesn't get choked out during transcoding! Also, CPUs with multiple threads per core will be numbered in pairs (e.g. passing only core #4 would be `--cpuset-cpus='5,6'`)
+    4. Fill in the list of CPU core threads to give the container in `--cpuset-cpus`. It's highly recommended to leave at least one core for the hypervisor to use, so the host machine doesn't get choked out during transcoding! Also, CPUs with multiple threads per core will be numbered in pairs (e.g. passing only core #4 would be `--cpuset-cpus='5,6'`)
     5. Save and close
 5. Run the container with `sudo ./start-arm-container.sh`
 
-You will then need to visit `http://WEBSERVER_IP:PORT/setup`
-This will create the db file and folders, it will also ask you to create an admin account and password. 
+You will then need to visit http://WEBSERVER_IP:PORT/setup This will create the db file and folders, it will also create an admin account and password.
+An admin account is required to view rips and settings. A default one has been created for you.
 
-**You must create an admin account!
-ARM won't let you view rips, or settings without an admin account.**
+Username: **admin**
 
-ARM should now be fully setup, and ripping should start when a disc is inserted.
+Password: **password**
 
 ## This was possible thanks to the work of 
 
