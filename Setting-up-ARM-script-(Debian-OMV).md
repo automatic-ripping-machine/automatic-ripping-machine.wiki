@@ -3,6 +3,8 @@
 
 This is **not recommended** for first time installations. This was only really intended to be used to reinstall on an environment you know works fully with ARM
 
+**contrib repositories are required!**
+
 ## For the attended install use:
  ```
  sudo apt install wget
