@@ -1,12 +1,40 @@
-## Current pre-release -  v2.6.x
+## Pre-release - V2.6.4
+* drop github actor as it breaks packages by @1337-server in https://github.com/automatic-ripping-machine/automatic-ripping-machine/pull/528
+* Update to 2.6.4 by @1337-server in https://github.com/automatic-ripping-machine/automatic-ripping-machine/pull/536
+
+Fixes 
+- 1337-server/automatic-ripping-machine#201
+- 1337-server/automatic-ripping-machine#203
+- 1337-server/automatic-ripping-machine#207
+- 1337-server/automatic-ripping-machine#180 now fully saves
+- [Fix ARM UI tests](https://github.com/1337-server/automatic-ripping-machine/commit/dfcd69b211b91abf921489e11f7d9ad5e4121eaf) Now correctly moves file, so testing doesn't fail
+- Added test to check for breakages for Ubuntu 18
+- Fix for scheduled actions not building docker image correctly
+- Adds support for sr0-sr9 in docker
+- Re-adds support for MakeMKV key in docker
+### Python version bumps
+- [Bump beautifulsoup4 from 4.10.0 to 4.11.1](https://github.com/1337-server/arm-dependencies/commit/901f64457d77673a2d96cad7adc91cbab5ee327c)
+- [Bump soupsieve from 2.3.1 to 2.3.2.post1](https://github.com/1337-server/arm-dependencies/commit/df63d3e206fda5b417f3287c7f56cae628a7d318)
+- [Bump cffi from 1.15.0 to 1.15.1 ](https://github.com/1337-server/arm-dependencies/commit/f3aca97bc978d2e3357f32b41783044bb4091835)
+- [Bump flask-wtf from 1.0.0 to 1.0.1 ](https://github.com/1337-server/arm-dependencies/commit/24283a8979380f0011ef0b810641c6fe7f7b50b7)
+- [Bump xmltodict from 0.12.0 to 0.13.0 ](https://github.com/1337-server/arm-dependencies/commit/cdc92461cf1c527ab210f683a52e3a8f583a0280)
+- [Bump sqlalchemy from 1.4.32 to 1.4.39](https://github.com/1337-server/arm-dependencies/commit/e9c08f6f790d30b2d396c303396784b7dd65f874)
+- [Bump psutil from 5.9.0 to 5.9.1 ](https://github.com/1337-server/arm-dependencies/commit/4c830553911d050f72776a699aa1d5c879672ab0)
+- [Bump apprise from 0.9.7 to 0.9.9 ](https://github.com/1337-server/arm-dependencies/commit/3d1e4e5fe426fdc15fededade8d32c6bfdb8ea34)
+- [Bump urllib3 from 1.26.9 to 1.26.10 ](https://github.com/1337-server/arm-dependencies/commit/00ab6de0f7c51fed12303708bee7b0f30988fcb1)
+- [Bump certifi from 2021.10.8 to 2022.6.15 ](https://github.com/1337-server/arm-dependencies/commit/80c4cc36357a1a8e54020c7214a891c35f3ee079)
+- [Bump actions/setup-python from 2 to 4 ](https://github.com/1337-server/arm-dependencies/commit/b478e5ef251e6ed0ac86893037090b526e4e9369)
+
+
+## v2.6.0 > v2.6.3
    - Fixed Ubuntu 18 support
    - Added submodule for arm dependencies
    - Added port param to install script
-   - Fixed #126
-   - Fixed #143
-   - Fixed #154
-   - Fixed #155
-   - Fixed #157
+   - Fixed 1337-server/automatic-ripping-machine#126
+   - Fixed 1337-server/automatic-ripping-machine#143
+   - Fixed 1337-server/automatic-ripping-machine#154
+   - Fixed 1337-server/automatic-ripping-machine#155
+   - Fixed 1337-server/automatic-ripping-machine#157
    - Fix for modal not showing fixperms text
    - Added helper note/comment for makemkv codes
    - Added git version to logging
@@ -18,8 +46,6 @@
    - MakeMKV now fully respects the minlength from cfg (MakeMKV was ignoring anything below 2 mins)
    - Music disc now eject on success or failure (eject removed from default abcde.config)
    - Converted all js strings to template strings
-
-
 
 ## v2.6.0
    - Fixes #129 (Jobs arent removed from index when completed)
