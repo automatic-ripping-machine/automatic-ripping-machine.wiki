@@ -2,7 +2,7 @@
 
 ### **This is not compatible with the snap version of docker!**
 
-A pre-built image has been added to docker hub [HERE](https://hub.docker.com/repository/docker/1337server/automatic-ripping-machine).
+A pre-built image has been added to docker hub [HERE](https://hub.docker.com/repository/docker/automaticrippingmachine/automatic-ripping-machine).
 
 ## Installing Linux
 - Select the option to install all third-party drivers
@@ -16,17 +16,17 @@ If running in a VM, make sure all disks are available to your distro via hardwar
 ```
 sudo apt install wget lsscsi
 lsscsi -g
-wget https://raw.githubusercontent.com/1337-server/automatic-ripping-machine/v2_devel/scripts/installers/docker-setup.sh
+wget https://raw.githubusercontent.com/automatic-ripping-machine/automatic-ripping-machine/v2_devel/scripts/installers/docker-setup.sh
 sudo chmod +x docker-setup.sh
 ```
 
 ## Setup ARM Docker
-The script defaults to installing the `latest` tagged image from the `1337server` ARM from *DockerHub*.
+The script defaults to installing the `latest` tagged image from the `automaticrippingmachine` ARM from *DockerHub*.
 - To specify a tag, add `-t <tag>`
 - To specify a fork, add `-f <fork>`
 
 To install default: `sudo ./docker-setup.sh`  
-To install from a different repo, tag: `sudo ./docker-setup.sh -f 1337server -t dev_build`
+To install from a different repo, tag: `sudo ./docker-setup.sh -f automaticrippingmachine -t dev_build`
 
 The script will now:
 1. Create an `arm` user and group if they don't exist
