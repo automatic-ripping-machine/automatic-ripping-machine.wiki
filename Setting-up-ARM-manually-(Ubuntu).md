@@ -36,7 +36,6 @@ sudo passwd arm
 ```bash
 sudo apt-get install git lsdvd -y
 sudo add-apt-repository ppa:heyarje/makemkv-beta
-sudo add-apt-repository ppa:stebbins/handbrake-releases
 
 NumOnly=$(cut -f2 <<< `lsb_release -r`) && case $NumOnly in "16.04" ) sudo add-apt-repository ppa:mc3man/xerus-media;; "18.04" ) sudo add-apt-repository ppa:mc3man/bionic-prop;; "20.04" ) sudo add-apt-repository ppa:mc3man/focal6;; *) echo "error in finding release version";; esac
 
