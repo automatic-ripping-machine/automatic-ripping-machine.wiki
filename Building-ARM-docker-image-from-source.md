@@ -28,7 +28,7 @@ usermod -aG cdrom,video arm
 ```
 
 ### Build the image:
-`git clone https://github.com/1337-server/automatic-ripping-machine.git arm`  
+`git clone https://github.com/automatic-ripping-machine/automatic-ripping-machine.git arm`  
 
 `cd arm`
 
