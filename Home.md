@@ -4,6 +4,11 @@ Insert an optical disc (Blu-ray, DVD, CD) and checks to see if it's audio, video
 
 See: https://b3n.org/automatic-ripping-machine for a more detailed breakdown of how the project started.
 
+## Supported Operating Systems
+
+
+
+
 
 ## Current Features
 
