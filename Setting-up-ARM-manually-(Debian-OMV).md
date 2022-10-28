@@ -17,12 +17,12 @@ sudo regionset /dev/sr0
 
 Sets up graphics drivers, does Ubuntu update & Upgrade, gets Ubuntu to auto set up driver, and finally installs and setups up avahi-daemon
 ```
-groupadd arm
-useradd -m arm -g arm -G cdrom
-passwd arm
+sudo groupadd arm
+sudo useradd -m arm -g arm -G cdrom
+sudo passwd arm
 echo -e "${RED}Installing git${NC}"
-apt-get install git wget
-apt-get install build-essential pkg-config libc6-dev libssl-dev libexpat1-dev libavcodec-dev libgl1-mesa-dev qtbase5-dev zlib1g-dev
+sudo apt-get install git wget
+sudo apt-get install build-essential pkg-config libc6-dev libssl-dev libexpat1-dev libavcodec-dev libgl1-mesa-dev qtbase5-dev zlib1g-dev
 
 ```
 
@@ -47,23 +47,23 @@ sudo make install
 cd ../makemkv-bin-1.16.7
 make
 sudo make install
-apt install ffmpeg
-apt install handbrake-cli libavcodec-extra
-apt install libdvdcss2
-apt install abcde flac imagemagick glyrc cdparanoia
-apt install at
-apt install python3 python3-pip
-apt install libcurl4-openssl-dev libssl-dev  
-apt install libdvd-pkg
+sudo apt install ffmpeg
+sudo apt install handbrake-cli libavcodec-extra
+sudo apt install libdvdcss2
+sudo apt install abcde flac imagemagick glyrc cdparanoia
+sudo apt install at
+sudo apt install python3 python3-pip python3-libdiscid
+sudo apt install libcurl4-openssl-dev libssl-dev  
+sudo apt install libdvd-pkg
 wget http://download.videolan.org/pub/debian/stable/libdvdcss2_1.2.13-0_amd64.deb
 wget http://download.videolan.org/pub/debian/stable/libdvdcss_1.2.13-0.debian.tar.gz
 wget http://ftp.us.debian.org/debian/pool/contrib/libd/libdvd-pkg/libdvd-pkg_1.4.0-1-2_all.deb
 sudo dpkg -i libdvdcss2_1.2.13-0_amd64.deb
 sudo dpkg -i libdvd-pkg_1.4.0-1-2_all.deb
-apt --fix-broken install
+sudo apt --fix-broken install
 dpkg-reconfigure libdvd-pkg
-apt install default-jre-headless
-apt install eject
+sudo apt install default-jre-headless
+sudo apt install eject
 
 ```
 
