@@ -63,13 +63,16 @@ sudo chown -R arm:arm arm
 cd arm
 sudo pip3 install -r requirements.txt 
 sudo cp /opt/arm/setup/51-automedia.rules /etc/udev/rules.d/
-sudo ln -s /opt/arm/setup/.abcde.conf /home/arm/
 sudo cp docs/arm.yaml.sample arm.yaml
 sudo chown arm:arm arm.yaml
 sudo mkdir /etc/arm/
 sudo ln -s /opt/arm/arm.yaml /etc/arm/
 sudo chmod +x /opt/arm/scripts/arm_wrapper.sh
 sudo chmod +x /opt/arm/scripts/update_key.sh
+
+cp --no-clobber "/opt/arm/setup/.abcde.conf" "/etc/.abcde.conf"
+chown arm:arm "/etc/.abcde.conf"
+sudo -u arm ln -sf /etc/.abdce.conf /etc/arm/config/abcde.conf
 
 ```
 
@@ -92,6 +95,10 @@ sudo chmod +x /opt/arm/scripts/update_key.sh
 
 ### Installing the ARMui service
 
+    
+Create folders required to run the ARM service
+```sudo -u arm mkdir -p /home/arm/logs```
+
 Create a new service file
 ```sudo nano /etc/systemd/system/armui.service ``` 
 
@@ -108,8 +115,8 @@ User=arm
 Group=arm
 ## Add your path to your logfiles if you want to enable logging
 ## Remember to remove the # at the start of the line
-#StandardOutput=append:/PATH-TO-MY-LOGFILES/WebUI.log
-#StandardError=append:/PATH-TO-MY-LOGFILES/WebUI.log
+#StandardOutput=append:/home/arm/logs/WebUI.log
+#StandardError=append:/home/arm/logs/WebUI.log
 Restart=always
 RestartSec=3
 ExecStart=python3 /opt/arm/arm/runui.py
