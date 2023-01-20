@@ -72,7 +72,8 @@ sudo chmod +x /opt/arm/scripts/update_key.sh
 
 cp --no-clobber "/opt/arm/setup/.abcde.conf" "/etc/.abcde.conf"
 chown arm:arm "/etc/.abcde.conf"
-sudo -u arm ln -sf /etc/.abdce.conf /etc/arm/config/abcde.conf
+sudo mkdir -p /etc/arm/config
+su - arm -c "ln -sf /etc/.abdce.conf /etc/arm/config/abcde.conf"
 
 ```
 
