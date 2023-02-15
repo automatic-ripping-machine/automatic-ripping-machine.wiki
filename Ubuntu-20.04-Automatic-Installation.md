@@ -1,3 +1,5 @@
+# IMPORTANT: This installation method is no longer supported. Please install ARM as a [Docker Container](https://github.com/automatic-ripping-machine/automatic-ripping-machine/wiki/docker) instead
+
 # Automatically Install ARM on Ubuntu 20.04
 The ARM installation script supports both Ubuntu Desktop 20.04 and Ubuntu Server 20.04
 
