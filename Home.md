@@ -10,11 +10,9 @@ See: https://b3n.org/automatic-ripping-machine for a more detailed breakdown of 
 This is a small project with few maintainers. As such we do not have the time to support a large number of distributions, and system's are chosen for support by most common use. We officially support the following operating systems:
 | Operating System | Versions     |
 |------------------|--------------|
-| Ubuntu Desktop   | 18.04, 20.04 |
-| Ubuntu Server    | 20.04        |
-| Debian           | 11           |
+| Ubuntu Desktop   | 20.04 |
 
-Please note that if you open an issue to ask for help, if the OS you are using is not on this list you will be asked to reimage and try again or your issue may be closed.
+Please note that if you open an issue to ask for help, if the OS you are using is not on this list you will be asked to reimage and try again or your issue will be closed.
 
 If you use an unsupported operating system and can't or don't want to reimage, that's okay! Please try our [Docker image](https://github.com/automatic-ripping-machine/automatic-ripping-machine/wiki/docker) instead.
 
