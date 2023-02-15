@@ -1,4 +1,4 @@
-
+# IMPORTANT: This installation method is no longer supported. Please install ARM as a [Docker Container](https://github.com/automatic-ripping-machine/automatic-ripping-machine/wiki/docker) instead
 
 ## Manual Install Guide
 
