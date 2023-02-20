@@ -80,12 +80,7 @@ You should pass in
     --device="/dev/sr0:/dev/sr0" \
     --device="/dev/sg1:/dev/sg1" \
 ```
-This isn't required, arm will still work but it will not perform as well as it can.
+This isn't required, arm will still work, but it will not perform as well as it can.
 
 ### Troubleshooting
 Please see the [docker troubleshooting page](https://github.com/automatic-ripping-machine/automatic-ripping-machine/wiki/Docker-Troubleshooting)
-
-## This was possible thanks to the work of 
-
-- [shitwolfymakes's Repo](https://github.com/shitwolfymakes/automatic-ripping-machine)
-- [Deekue's Repo](https://github.com/deekue/automatic-ripping-machine)
