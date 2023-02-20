@@ -11,7 +11,7 @@ A pre-built image has been added to docker hub [HERE](https://hub.docker.com/rep
 ## Prepare Linux
 If running in a VM, make sure all disks are available to your distro via hardware passthrough in the VM Hypervisor software and confirm all drives are showing up by running `lsscsi -g`
 
-**This script only supports linux distros using the `apt` package manager. Support for pacman distros will come soon**
+**This script only supports Linux distros using the `apt` package manager.**
 
 ```
 sudo apt install wget lsscsi
@@ -47,14 +47,9 @@ The script will now:
     5. Save and close
 5. Run the container with `sudo ./start-arm-container.sh`
 
-You will then need to visit http://WEBSERVER_IP:PORT/setup This will create the db file and folders, it will also create an admin account and password.
+You will then need to visit http://WEBSERVER_IP:PORT
 An admin account is required to view rips and settings. A default one has been created for you.
 
 Username: **admin**
 
 Password: **password**
-
-## This was possible thanks to the work of 
-
-- [shitwolfymakes's Repo](https://github.com/shitwolfymakes/automatic-ripping-machine)
-- [Deekue's Repo](https://github.com/deekue/automatic-ripping-machine)
