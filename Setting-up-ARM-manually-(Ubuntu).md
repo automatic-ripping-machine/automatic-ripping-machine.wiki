@@ -134,19 +134,11 @@ sudo systemctl start armui
 
 Setup is now almost complete! Reboot...
 
-## Setting up the database
-Before you visit the setup page you may need to fix permissions in the arm home directory
+## Post install
+You may need to fix permissions in the arm home directory
 `sudo chmod -R 775 /home/arm`
-
-You will need to visit your http://WEBSERVER_IP:WEBSERVER_PORT/setup  
-							&#x26A0; &#x26A0; **!!!WARNING!!!** &#x26A0; &#x26A0;  					
-
-Visiting this page will delete your current database and create a new db file. You WILL lose jobs/tracks/etc from your database
-This will set up the new database, and ask you to make an admin account. Because of the changes to the armui it is not possible to view/change/delete entries without logging in. 
-Due to these large number of changes to the database it is not currently possible to upgrade without creating a new database, this may change later
-but for now you will lose all previous jobs/tracks/configs.
-
-Once it has deleted the current database, it will redirect you to sign in. The default username and password is
+				
+The default username and password is
 
 - Username: admin 
 - Password: password
