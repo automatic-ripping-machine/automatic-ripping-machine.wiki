@@ -133,7 +133,7 @@ When running `makemkvcon -r --cache=1 info disc:9999` each line will be a drive 
 the line should then be split by comma and you will get this information.
  
 1. Drive number
-2. Drive status (empty=0, Open=1, close=2?, loading=3)
+2. Drive status (empty=0, Open=1, close=2?, loading=3, not-attached=256)
 3. Unknown (Always 999)
 4. Disc type (cd=0 & null, dvd=1, BD=12,28)
 5. Drive details/name
