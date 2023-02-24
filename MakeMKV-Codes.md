@@ -123,3 +123,19 @@ S = Details of tracks (video, audio)
 ----------------
 
 Originally from https://github.com/JasonMillward/Autorippr/blob/master/NOTES.md
+
+
+# Info output explained
+
+When running `makemkvcon -r --cache=1 info disc:9999` each line will be a drive and its details
+
+`DRV:0,2,999,1,"DVD-ROM TEAC DVD-ROM DV28SV R.0C","WRATH_OF_THE_TITANS","/dev/sr0"`
+the line should then be split by comma and you will get this information.
+ 
+1. Drive number
+2. Drive status (empty=0, Open=1, close=2?, loading=3)
+3. Unknown (Always 999)
+4. Disc type (cd=0 & null, dvd=1, BD=12,28)
+5. Drive details/name
+6. Media title/label
+7. Drive path
