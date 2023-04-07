@@ -45,7 +45,7 @@ The script will now:
     3. Fill in the appropriate paths for the volumes being mounted
     4. Fill in the list of CPU core threads to give the container in `--cpuset-cpus`. It's highly recommended to leave at least one core for the hypervisor to use, so the host machine doesn't get choked out during transcoding! Also, CPUs with multiple threads per core will be numbered in pairs (e.g. passing only core #4 would be `--cpuset-cpus='5,6'`)
     5. Save and close
-5. Run the container with `sudo ./start-arm-container.sh`
+5. Run the container with `sudo ./start_arm_container.sh`
 
 You will then need to visit http://WEBSERVER_IP:PORT
 An admin account is required to view rips and settings. A default one has been created for you.
