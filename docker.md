@@ -39,7 +39,7 @@ The script will now:
 1. In a terminal session, 
 2. In a terminal session, type `id -u arm` and make a note of the returned value
 3. In a terminal session, type `id -g arm` and make a note of the returned value
-4. Open up `start-arm-container.sh` in the text editor of your choice. 
+4. Open up `start_arm_container.sh` in the text editor of your choice. 
     1. If the returned value of 1. is not 1000, enter that value for `ARM_UID`. If the returned value is 1000, delete that line from the script.
     2. If the returned value of 2. is not 1000, enter that value for `ARM_GID`. If the returned value is 1000, delete that line from the script.
     3. Fill in the appropriate paths for the volumes being mounted
