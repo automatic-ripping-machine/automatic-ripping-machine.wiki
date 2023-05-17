@@ -12,10 +12,15 @@ This is a small project with few maintainers. As such we do not have the time to
 |------------------|--------------|
 | Ubuntu Desktop   | 20.04 |
 
+The current main development effort is going into the Docker container, for minimal issues in deployment and setup use the provided docker image.
+
 Please note that if you open an issue to ask for help, if the OS you are using is not on this list you will be asked to reimage and try again or your issue will be closed.
 
 If you use an unsupported operating system and can't or don't want to reimage, that's okay! Please try our [Docker image](https://github.com/automatic-ripping-machine/automatic-ripping-machine/wiki/docker) instead.
 
+
+## Get Started
+[Getting Started](https://github.com/automatic-ripping-machine/automatic-ripping-machine/wiki/Getting-Started on your journey with ARM
 
 ## Current Features
 
@@ -27,7 +32,7 @@ If you use an unsupported operating system and can't or don't want to reimage, t
     - Rip using MakeMKV or HandBrake (can rip all features or main feature)
     - Eject disc and queue up Handbrake transcoding when done
     - Transcoding jobs are asynchronously batched from ripping
-    - Send notifications on updates via IFTTT, Pushbullet, Pushover, Discord, Slack, Telegram and many more! 
+    - Send notifications on updates via IFTTT, Pushbullet, Pushover, Discord, Slack, Telegram and many more!
   - If audio (CD) - rip using abcde  (get discdata and album art from musicbrainz)
   - If data (Blu-Ray, DVD, or CD) - make an ISO backup
 - Headless, designed to be run from a server
@@ -36,4 +41,3 @@ If you use an unsupported operating system and can't or don't want to reimage, t
 - Intel QuickSync support
 - NVIDIA NVENC support
 - AMD VCE support
-
