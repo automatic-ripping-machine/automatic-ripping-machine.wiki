@@ -65,6 +65,11 @@ sudo usermod -a -G render arm
 ```
 
 ------
+## 🐋 - NVENC doesn't work
+
+Be sure that both variables for `NVIDIA_DRIVER_CAPABILITIES=all`
+and `--gpus all` are set as NVENC won't work without them
 
 ## HandBrake Official Documentation 
 For more detailed information you can read through the official HandBrake documentation [HandBrake Building for linux](https://handbrake.fr/docs/en/1.3.0/developer/build-linux.html)
+
