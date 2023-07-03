@@ -45,3 +45,8 @@ These can be changed to suit your needs
     -v "/my-logs-path:/home/arm/logs" \
     -v "/my-media-path:/home/arm/media" \
 ```
+
+## NVENC doesn't work
+
+Be sure that both variables for `NVIDIA_DRIVER_CAPABILITIES=all`
+and `--gpus all` are set as NVENC won't work without them
