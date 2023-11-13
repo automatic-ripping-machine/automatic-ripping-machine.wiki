@@ -10,7 +10,7 @@
 3. Install the docker plugin for your IDE (You can skip this step if you IDE comes with Dockerfile support)
 
 4. Clone the docker branch to your filesystem
-    - `git clone -b docker --depth=1 https://github.com/1337-server/automatic-ripping-machine.git` (This will clone to the current directory)
+    - `git clone --recurse-submodule https://github.com/1337-server/automatic-ripping-machine.git` (This will clone to the current directory)
 
 5. Open the cloned directory with your IDE
 
