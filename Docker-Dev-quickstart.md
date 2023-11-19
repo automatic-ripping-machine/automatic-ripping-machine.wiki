@@ -69,3 +69,12 @@
 10. Once you have made changes you should now be able to Run/build the image (Shift+F10).
    It should now build the image, push the image to docker and then open a new tab in Pycharm labeled Services. 
    This will output the dockers log for easier debugging.
+
+# Troubleshooting
+
+### `[Errno 2] No such file or directory: 'curl-config'` when installing python requirements
+This issue is caused by your system not having the `curl` libraries installed.  
+To fix this on Ubuntu or Debian, run:
+```bash
+sudo apt install libcurl4-openssl-dev libssl-dev
+```
