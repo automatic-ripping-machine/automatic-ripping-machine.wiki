@@ -2,7 +2,7 @@
 
 This is the config file for almost all changeable settings of ARM, all of these are very well documented in the file itself.  
 
-The default location for this file is `/opt/arm/arm.yaml` but it is linked to `/etc/arm/arm.yaml`
+The default location for this file is `/etc/arm/config/arm.yaml`
  
 However for clarity they are listed here.
 
@@ -23,4 +23,4 @@ They include
 
 
 
-You can view the full file here  [arm.yaml](https://github.com/automatic-ripping-machine/automatic-ripping-machine/blob/v2_devel/docs/arm.yaml.sample)
+You can view the full sample file here  [arm.yaml](https://github.com/automatic-ripping-machine/automatic-ripping-machine/blob/main/setup/arm.yaml)
