@@ -17,7 +17,7 @@
 **Web Page Overview**
   - _Coming Soon_
   - **Settings**
-    - [Drive Management](Settings-Drives)
+    - [Drive Management](Settings-Drives.md)
 
 **[Known Issues](https://github.com/automatic-ripping-machine/automatic-ripping-machine/wiki/Known-Issues)**
 
